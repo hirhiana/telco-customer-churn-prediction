@@ -41,11 +41,3 @@ Group case study for **GBA 6210 Data Mining for Business Analytics** (M.S. Busin
 1. Download `WA_Fn-UseC_-Telco-Customer-Churn.csv` from the Kaggle link above and save it as `Telco-Customer-Churn.csv` next to the script.
 2. In R, install the packages: `install.packages(c("lsr", "ggplot2", "caret", "rpart", "rpart.plot", "e1071", "FNN", "pROC", "moments"))`
 3. Run `telco_churn_analysis.R`.
-
-## Team (Group 7)
-
-Ghalib Algamish, Bianca Louise Del Castillo, Rhiana Le, Ja Lu Mai, Sara Roldan Calderon
-
-**My role (Rhiana Le):** model evaluation, which covers the 10-fold cross-validation results, the comparison of the three models (ROC/AUC, lift charts, overfitting check), and the recommendation of logistic regression. I also contributed to data exploration. Section authors are listed in the report.
-
-Course: GBA 6210, Dr. Shuo Zeng. Shared with the team's agreement.
